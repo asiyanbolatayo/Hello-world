@@ -1,3 +1,4 @@
 Day 1: Git practice
 Cloning repository
 Editing files
+Day 2: Push and pull practice
