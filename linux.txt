@@ -5,3 +5,5 @@ Linux Commands
 2. uname -a: To get the device information
 
 3. mkdir/rmdir: TO create and remove directory in linux respectively.
+
+5. Nano/touch: To create file in Linux.
