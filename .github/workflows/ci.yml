@@ -1,17 +1,22 @@
-name: CI Pipeline
+name: CI/CD Pipeline
 
 on:
   push:
     branches: [ main ]
 
 jobs:
-  test:
+  ci:
     runs-on: ubuntu-latest
 
     steps:
       - uses: actions/checkout@v4
 
-      - name: Run test
-        run: |
-           echo "Running tests..."
-           test -f README.md
+      - name: Test
+        run: test -f README.md
+
+      - name: Build
+        run: echo "Building app..."
+
+      - name: Deploy
+        run: echo "Deploying app..."
+           
