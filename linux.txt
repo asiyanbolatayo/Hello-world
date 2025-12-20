@@ -1,4 +1,4 @@
-Linux Commands
+***Linux Commands***
 
 1. ls: - To list file and directories in a path
 
@@ -6,4 +6,7 @@ Linux Commands
 
 3. mkdir/rmdir: TO create and remove directory in linux respectively.
 
-5. Nano/touch: To create file in Linux.
+4. Nano/touch: To create file in Linux
+
+5. Ps aux, ps -ef, ps: To get processes on Linux.
+
