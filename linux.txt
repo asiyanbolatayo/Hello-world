@@ -1,0 +1,7 @@
+Linux Commands
+
+1. ls: - To list file and directories in a path
+
+2. uname -a: To get the device information
+
+3. mkdir/rmdir: TO create and remove directory in linux respectively.
