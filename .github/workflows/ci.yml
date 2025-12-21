@@ -27,4 +27,4 @@ jobs:
 
       - name: Push Docker image
         run: |
-          docker push ${{ secrects.DOCKER_USERNAME }}/my-docker-app:latest
+          docker push ${{ secrets.DOCKER_USERNAME }}/my-docker-app:latest
