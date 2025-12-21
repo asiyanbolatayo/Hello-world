@@ -1,4 +1,4 @@
-***Linux Commands***
+**Linux Commands**
 
 1. ls: - To list file and directories in a path
 
