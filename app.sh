@@ -1,2 +1,3 @@
 #!/bin/sh
-echo "Hello from Docker CI"
+echo "Starting web server..."
+python3 -m http.server 80
